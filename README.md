@@ -65,7 +65,7 @@ Users are stored locally with the following fields:
 - id: Unique identifier (timestamp-based)
 - username: Login username
 - mobile: 10-digit mobile number (normalized)
-- password: Plain text password (for demo purposes)
+- password: hashed before storage (demo build — do not reuse real passwords)
 - profileName: Display name
 - email: Email address
 - emergencyContact1/2: Emergency contact numbers
@@ -89,7 +89,7 @@ Safety reports submitted by users contain:
 
 ### Frontend Setup
 ```bash
-git clone https://github.com/Aarushyadav-994/Safera-App.git
+git clone https://github.com/devanshRaana/Safera-App.git
 cd Safera-App
 npm install
 npm start
