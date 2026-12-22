@@ -1,6 +1,7 @@
 // RouteService.js
 
-const ORS_API_KEY = 'eyJvcmciOiI1YjNjZTM1OTc4NTExMTAwMDFjZjYyNDgiLCJpZCI6IjI1Yjg3OTdiYjFmYTQzMzQ5MDYwODk2MTNlZjQ3MjBhIiwiaCI6Im11cm11cjY0In0=';
+const ORS_API_KEY = process.env.EXPO_PUBLIC_ORS_API_KEY;
+if (!ORS_API_KEY) { console.warn('EXPO_PUBLIC_ORS_API_KEY is not set. Copy .env.example to .env and add your OpenRouteService key.'); }
 
 const ROUTE_PROFILES = [
   { name: 'foot-walking', pref: 'recommended' },
