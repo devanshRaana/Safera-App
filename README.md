@@ -121,7 +121,7 @@ The backend runs on port 3000 by default. For production, set the PORT environme
 
 ### OpenRouteService (ORS)
 - Purpose: Geocoding and multi-modal routing
-- API Key: Included in RouteService.js
+- API Key: set EXPO_PUBLIC_ORS_API_KEY in a local .env file (see .env.example)
 - Endpoints Used:
   - Geocoding: `/geocode/search`
   - Directions: `/v2/directions/{profile}`
